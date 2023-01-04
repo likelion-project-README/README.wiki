@@ -9,7 +9,7 @@ React Router의 개인 경로는 사용자가 경로를 방문할 수 있는 권
         
 authorization(인증)이 true일 경우 PrivateRoutes가 실행됩니다. 인증이 이루어지지 않은 경우에는 PrivateRoutesRev가 실행됩니다. 여기서 authorization는 리소스에 액세스할 수 있는 권한을 부여하는 프로세스, 즉 권한이 있는 유저인지 확인하는 절차입니다. PrivateRoutes와 PrivateRoutesRev일 때 실행되는 Route는 App.jsx에 정리되어 있습니다.
 
-<br>
+       <br>
 
         - privateRoutes.jsx
         
