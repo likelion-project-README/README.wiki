@@ -35,5 +35,5 @@ const PrivateRoutesRev = ({ authorization }) => {
         
 export default PrivateRoutesRev;
 ```
-    <br>
+<br>
    
