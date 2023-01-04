@@ -48,6 +48,31 @@
     };
     
     ```
+    <br>
+
+- 프로필 수정 페이지에서 계정명과 프로필 이미지를 수정할 경우 변경된 값을 다시 atom의 value로 설정해 해당 atom을 구독하고 있는 컴포넌트에서도 변경된 값을 반영하도록 했습니다.
+    
+    - ProfileEdit.jsx
+    
+    ```jsx
+    import { accountnameData, profileImageData } from '../../atoms/LoginData';
+    
+    **const setEditedProfileImg = useSetRecoilState(profileImageData);
+    const setEditedAccoutName = useSetRecoilState(accountnameData);**
+    
+    const editProfile = async (e) => {
+          const editedUserData = await editProfileAPI(
+            userName,
+            userId,
+            userIntro,
+            uerImg,
+          );
+          **setEditedProfileImg(editedUserData.image);
+          setEditedAccoutName(editedUserData.accountname);**
+        }
+      };
+    ```
+    <br>
 
     - Comment.jsx
     
@@ -77,27 +102,4 @@
     	  );
     }
     ```
-    <br>
 
-- 프로필 수정 페이지에서 계정명과 프로필 이미지를 수정할 경우 변경된 값을 다시 atom의 value로 설정해 해당 atom을 구독하고 있는 컴포넌트에서도 변경된 값을 반영하도록 했습니다.
-    
-    - ProfileEdit.jsx
-    
-    ```jsx
-    import { accountnameData, profileImageData } from '../../atoms/LoginData';
-    
-    **const setEditedProfileImg = useSetRecoilState(profileImageData);
-    const setEditedAccoutName = useSetRecoilState(accountnameData);**
-    
-    const editProfile = async (e) => {
-          const editedUserData = await editProfileAPI(
-            userName,
-            userId,
-            userIntro,
-            uerImg,
-          );
-          **setEditedProfileImg(editedUserData.image);
-          setEditedAccoutName(editedUserData.accountname);**
-        }
-      };
-    ```
