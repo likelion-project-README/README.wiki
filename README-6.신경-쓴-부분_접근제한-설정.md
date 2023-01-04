@@ -22,17 +22,18 @@ const PrivateRoutes = ({ authorization }) => {
         
 export default PrivateRoutes;
 ```
+<br>
         
 - privateRoutesRev.jsx
         
-        ```jsx
-        import { Navigate, Outlet } from 'react-router-dom';
+```jsx
+import { Navigate, Outlet } from 'react-router-dom';
         
-        const PrivateRoutesRev = ({ authorization }) => {
-          return authorization ? <Outlet /> : <Navigate to='/' />;
-        };
+const PrivateRoutesRev = ({ authorization }) => {
+  return authorization ? <Outlet /> : <Navigate to='/' />;
+};
         
-        export default PrivateRoutesRev;
-        ```
+export default PrivateRoutesRev;
+```
     <br>
    
