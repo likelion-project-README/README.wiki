@@ -13,15 +13,15 @@ authorization(인증)이 true일 경우 PrivateRoutes가 실행됩니다. 인증
 
 - privateRoutes.jsx
         
-        ```jsx
-        import { Navigate, Outlet } from 'react-router-dom';
+```jsx
+import { Navigate, Outlet } from 'react-router-dom';
         
-        const PrivateRoutes = ({ authorization }) => {
-          return authorization ? <Navigate to='/' /> : <Outlet />;
-        };
+const PrivateRoutes = ({ authorization }) => {
+  return authorization ? <Navigate to='/' /> : <Outlet />;
+};
         
-        export default PrivateRoutes;
-        ```
+export default PrivateRoutes;
+```
         
 - privateRoutesRev.jsx
         
