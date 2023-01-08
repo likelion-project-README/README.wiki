@@ -79,6 +79,6 @@
 
     - **트러블 원인** 
     
-    정확히 알지는 못하였으나, useNavigate를 통해 URL 변경 시, 이전 페이지와 이후 페이지가 params 값만 다르고 그 외의 경로는 같다면, Route가 element 요소 전체를 새로 렌더링하지는 않아서 생기는 것 같다.
+    useNavigate를 통해 URL 변경 시, 이전 페이지와 이후 페이지가 params 값만 다르고 그 외의 경로는 같다면, Route가 element 요소 전체를 새로 렌더링하지는 않아서 생기는 것 같다.
     
    ![트러블원인 PNG](https://user-images.githubusercontent.com/112460506/210622874-f91acd51-ef0a-4162-b1b3-d49c1c5638b5.png)
